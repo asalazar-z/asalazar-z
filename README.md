@@ -1,16 +1,30 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**asalazar-z/asalazar-z** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- Typing intro -->
+<a href="#">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E6F95&center=true&vCenter=true&width=600&lines=Industrial+Engineer+%E2%86%92+Data+%26+BI" alt="Typing SVG" />
+</a>
 
-Here are some ideas to get you started:
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 👋 About me
+
+Industrial Engineer turned Data & BI professional, currently pursuing a Master's in Big Data, Data Science & AI (UCM) and studying at 42 Madrid. Prior experience in BI Operations and Data Analytics. Working towards Data Engineering.
+
+---
+
+### 🗂️ 42 Cursus Project Index
+
+| Project | Description | Stack | Repo |
+|---|---|---|---|
+| **libft** | Custom C library reimplementing standard functions (`strlen`, `memcpy`, linked lists, etc.) | `C` | [→ View repo](https://github.com/asalazar-z/libft) |
+| **get_next_line** | Function that reads a line from a file descriptor without `readline`, handling buffers and memory manually | `C` | [→ View repo](https://github.com/asalazar-z/get_next_line) |
+| **push_swap** | Sorting algorithm using two stacks with a minimal number of allowed operations | `C` `Algorithms` | [→ View repo](https://github.com/asalazar-z/push_swap) |
+
+---
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2e6f95,100:1e3a5f&height=100&section=footer" />
+</div>
