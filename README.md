@@ -17,8 +17,7 @@ Industrial Engineer turned Data & BI professional, currently pursuing a Master's
 
 ### 🗂️ 42 Cursus Project Index
 
-## <img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" height="28" /> Projects
-## C projects
+## <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="25"/> C Projects
 
 | Project | Description | Stack | Repo |
 |---|---|---|---|
