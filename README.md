@@ -17,6 +17,9 @@ Industrial Engineer turned Data & BI professional, currently pursuing a Master's
 
 ### 🗂️ 42 Cursus Project Index
 
+## <img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" height="28" /> Projects
+## C projects
+
 | Project | Description | Stack | Repo |
 |---|---|---|---|
 | **libft** | Custom C library reimplementing standard functions (`strlen`, `memcpy`, linked lists, etc.) | `C` | [→ View repo](https://github.com/asalazar-z/libft) |
