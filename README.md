@@ -22,9 +22,15 @@ Industrial Engineer turned Data & BI professional, currently pursuing a Master's
 | Project | Description | Stack | Repo |
 |---|---|---|---|
 | **libft** | Custom C library reimplementing standard functions (`strlen`, `memcpy`, linked lists, etc.) | `C` | [→ View repo](https://github.com/asalazar-z/libft) |
-| **get_next_line** | Function that reads a line from a file descriptor without `readline`, handling buffers and memory manually | `C` | [→ View repo](https://github.com/asalazar-z/get_next_line) |
-| **ft_printf** | A reimplementation of the C standard library printf() function understanding variadic functions in C | `C` | [→ View repo](https://github.com/asalazar-z/ft_printf) |
+| **get_next_line** | Function that reads a line from a file descriptor without `readline`, handling buffers and memory manually | `C` `Memory management`| [→ View repo](https://github.com/asalazar-z/get_next_line) |
+| **ft_printf** | A reimplementation of the C standard library printf() function understanding variadic functions in C | `C` `Variadic functions`| [→ View repo](https://github.com/asalazar-z/ft_printf) |
 | **push_swap** | Sorting algorithm using two stacks with a minimal number of allowed operations | `C` `Algorithms` | [→ View repo](https://github.com/asalazar-z/push_swap) |
+
+## <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="15"/> Projects
+
+| Project | Description | Stack | Repo |
+|---|---|---|---|
+| **Python00** | Basic python functions | `python` | [→ View repo](https://github.com/asalazar-z/python00) |
 
 ---
 
