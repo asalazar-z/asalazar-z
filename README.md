@@ -17,7 +17,7 @@ Industrial Engineer turned Data & BI professional, currently pursuing a Master's
 
 ### 🗂️ 42 Cursus Project Index
 
-## <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="25"/> C Projects
+## <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="15"/> Projects
 
 | Project | Description | Stack | Repo |
 |---|---|---|---|
