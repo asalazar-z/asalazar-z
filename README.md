@@ -17,7 +17,7 @@ Industrial Engineer turned Data & BI professional, currently pursuing a Master's
 
 ### 🗂️ 42 Cursus Project Index
 
-## <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="15"/> Projects
+## <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="20"/> Projects
 
 | Project | Description | Stack | Repo |
 |---|---|---|---|
@@ -26,7 +26,7 @@ Industrial Engineer turned Data & BI professional, currently pursuing a Master's
 | **ft_printf** | A reimplementation of the C standard library printf() function understanding variadic functions in C | `C` `Variadic functions`| [→ View repo](https://github.com/asalazar-z/ft_printf) |
 | **push_swap** | Sorting algorithm using two stacks with a minimal number of allowed operations | `C` `Algorithms` | [→ View repo](https://github.com/asalazar-z/push_swap) |
 
-## <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="15"/> Projects
+## <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="20"/> Projects
 
 | Project | Description | Stack | Repo |
 |---|---|---|---|
